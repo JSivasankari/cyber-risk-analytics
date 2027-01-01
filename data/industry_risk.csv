@@ -1,0 +1,8 @@
+Industry,BreachCount,TotalPwnedM,AvgPwnedM,MaxPwnedM,AvgSeverityScore,MaxSeverityScore,CredentialLeaks,AvgLagDays,MaxLagDays,CriticalBreaches,HighBreaches,YearFirstSeen,YearLastSeen,RiskScore,RiskScorePct,RiskLabel,CredLeakRate%
+Social Media,11,1473.56,133.96,509.46,3.29,5.2,4,677.55,2891,0,2,2008,2026,0.608,60.8,High,36.4
+Finance,1,7.2,7.2,7.2,6.6,6.6,0,356.0,356,0,1,2015,2015,0.3808,38.1,Medium,0.0
+Education,1,39.72,39.72,39.72,5.6,5.6,1,475.0,475,0,1,2018,2018,0.3065,30.6,Medium,100.0
+Gaming,3,173.16,57.72,172.87,4.87,7.2,3,371.0,916,1,0,2011,2019,0.3008,30.1,Medium,100.0
+Software/Tech,2,289.72,144.86,152.44,4.4,4.4,2,69.0,77,0,0,2013,2019,0.2215,22.2,Low,100.0
+Cloud Storage,1,68.65,68.65,68.65,2.8,2.8,1,1522.0,1522,0,0,2012,2012,0.1616,16.2,Low,100.0
+Email/Telecom,1,0.45,0.45,0.45,2.8,2.8,1,511.0,511,0,0,2012,2012,0.0456,4.6,Low,100.0
