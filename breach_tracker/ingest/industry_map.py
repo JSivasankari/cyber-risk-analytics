@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 """Maps a breach's domain to an industry (exact label match)."""
+=======
+"""Maps a breach's domain to an industry (first keyword match wins)."""
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
 
 DOMAIN_INDUSTRY = {
     # Social media
@@ -31,7 +35,16 @@ DOMAIN_INDUSTRY = {
 
 
 def map_industry(domain: str) -> str:
+<<<<<<< HEAD
     """Match a whole domain label (not a substring), else 'Other'."""
     labels = str(domain).lower().split(".")[:-1]
     return next((DOMAIN_INDUSTRY[x] for x in labels if x in DOMAIN_INDUSTRY),
                 "Other")
+=======
+    """Return the industry for a domain, or 'Other' if unknown."""
+    d = str(domain).lower()
+    for key, industry in DOMAIN_INDUSTRY.items():
+        if key in d:
+            return industry
+    return "Other"
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff

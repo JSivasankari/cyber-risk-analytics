@@ -15,8 +15,12 @@ def compute_industry_risk(df: pd.DataFrame) -> pd.DataFrame:
     R = 0.35*norm(avg_severity) + 0.25*norm(breach_count)
       + 0.25*norm(total_pwned_millions) + 0.15*norm(avg_lag)
     """
+<<<<<<< HEAD
     grp = add_risk_scores(
         aggregate_by_industry(df[df["Industry"] != "Other"]))
+=======
+    grp = add_risk_scores(aggregate_by_industry(df))
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
 
     for col in ROUND_COLS:
         grp[col] = grp[col].round(2)

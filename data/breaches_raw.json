@@ -1013,6 +1013,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "AfD",
     "Title": "AfD",
     "Domain": "afd.de",
@@ -1038,6 +1039,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "AgusiQTorrents",
     "Title": "AgusiQ-Torrents.pl",
     "Domain": "agusiq-torrents.pl",
@@ -1248,6 +1251,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "Alcon",
     "Title": "Alcon",
     "Domain": "alcon.com",
@@ -1275,6 +1279,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "AlienStealerLogs",
     "Title": "ALIEN TXTBASE Stealer Logs",
     "Domain": "",
@@ -1447,6 +1453,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "AmericanTower",
     "Title": "American Tower",
     "Domain": "americantower.com",
@@ -1475,6 +1482,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "Ameriprise",
     "Title": "Ameriprise",
     "Domain": "ameriprise.com",
@@ -1613,6 +1622,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "AngelOne",
     "Title": "Angel One",
     "Domain": "angelone.in",
@@ -1644,6 +1654,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "AnimalJam",
     "Title": "Animal Jam",
     "Domain": "animaljam.com",
@@ -2109,6 +2121,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "ARTE",
     "Title": "ARTE",
     "Domain": "arte.tv",
@@ -2134,6 +2147,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "ArtistsNClients",
     "Title": "Artists&Clients",
     "Domain": "artistsnclients.com",
@@ -2189,6 +2204,7 @@
   },
   {
     "Name": "Artvalue",
+<<<<<<< HEAD
     "Title": "Artvalue.com",
     "Domain": "artvalue.com",
     "BreachDate": "2019-06-19",
@@ -2196,6 +2212,15 @@
     "ModifiedDate": "2026-09-06T22:53:07Z",
     "PwnCount": 157692,
     "Description": "In June 2019, the France-based art valuation website Artvalue.com (now defunct) left their 158k member subscriber base publicly exposed in a text file on their website. The exposed data included names, usernames, email addresses and passwords stored as MD5 hashes. The site operator did not respond when contacted about the incident, although the exposed file was subsequently removed.",
+=======
+    "Title": "Artvalue",
+    "Domain": "artvalue.com",
+    "BreachDate": "2019-06-19",
+    "AddedDate": "2019-07-19T13:16:52Z",
+    "ModifiedDate": "2019-07-19T13:35:22Z",
+    "PwnCount": 157692,
+    "Description": "In June 2019, the France-based art valuation website <a href=\"http://artvalue.com/\" target=\"_blank\" rel=\"noopener\">Artvalue.com</a> left their 158k member subscriber base publicly exposed in a text file on their website. The exposed data included names, usernames, email addresses and passwords stored as MD5 hashes. The site operator did not respond when contacted about the incident, although the exposed file was subsequently removed.",
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "LogoPath": "https://logos.haveibeenpwned.com/Artvalue.png",
     "Attribution": null,
     "DisclosureUrl": null,
@@ -2280,6 +2305,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "AssuranceRetraite",
     "Title": "Assurance Retraite",
     "Domain": "lassuranceretraite.fr",
@@ -2312,6 +2338,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "AstroPID",
     "Title": "Astropid",
     "Domain": "astropid.com",
@@ -2525,7 +2553,11 @@
     "Attribution": null,
     "DisclosureUrl": "https://www.aura.com/press/release/statement-on-exposure-of-customer-information",
     "DataClasses": [
+<<<<<<< HEAD
       "Customer service records",
+=======
+      "Customer service comments",
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
       "Email addresses",
       "IP addresses",
       "Names",
@@ -4157,6 +4189,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "BreachForums2026",
     "Title": "BreachForums (2026)",
     "Domain": "bf.st",
@@ -4211,6 +4244,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "BreachForumsClone",
     "Title": "BreachForums Clone",
     "Domain": "breachforums.vc",
@@ -4264,6 +4299,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "BrinksHome",
     "Title": "Brinks Home",
     "Domain": "brinkshome.com",
@@ -4318,6 +4354,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "BTCAlpha",
     "Title": "BTC-Alpha",
     "Domain": "btc-alpha.com",
@@ -4486,6 +4524,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "BurgerKingRussia",
     "Title": "Burger King Russia",
     "Domain": "burgerkingrus.ru",
@@ -4515,6 +4554,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "BusinessAcumen",
     "Title": "Business Acumen Magazine",
     "Domain": "businessacumen.biz",
@@ -4832,6 +4873,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "Careers360",
     "Title": "Careers360",
     "Domain": "careers360.com",
@@ -4861,6 +4903,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "CarGurus",
     "Title": "CarGurus",
     "Domain": "cargurus.com",
@@ -4889,6 +4933,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "Carhartt",
     "Title": "Carhartt",
     "Domain": "carhartt.com",
@@ -4916,6 +4961,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "CarMax",
     "Title": "CarMax",
     "Domain": "carmax.com",
@@ -5000,6 +5047,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "CastleRAT",
     "Title": "CastleRAT",
     "Domain": "",
@@ -5025,16 +5073,26 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "Catho",
     "Title": "Catho",
     "Domain": "catho.com.br",
     "BreachDate": "2020-03-01",
     "AddedDate": "2020-08-18T22:52:39Z",
+<<<<<<< HEAD
     "ModifiedDate": "2026-10-29T04:15:13Z",
     "PwnCount": 1173012,
     "Description": "In approximately March 2020, the Brazilian recruitment website <a href=\"https://www.binarydefense.com/threat_watch/shinyhunters-serving-up-21-new-compromised-databases/\" target=\"_blank\" rel=\"noopener\">Catho was compromised and subsequently appeared alongside 20 other breached websites</a> listed for sale on a dark web marketplace. The breach included almost 11 million records with 1.2 million unique email addresses. Names, usernames and plain text passwords were also exposed.",
     "LogoPath": "https://logos.haveibeenpwned.com/Catho.png",
     "Attribution": "breachbase.pw",
+=======
+    "ModifiedDate": "2020-08-18T22:52:39Z",
+    "PwnCount": 1173012,
+    "Description": "In approximately March 2020, the Brazilian recruitment website <a href=\"https://www.binarydefense.com/threat_watch/shinyhunters-serving-up-21-new-compromised-databases/\" target=\"_blank\" rel=\"noopener\">Catho was compromised and subsequently appeared alongside 20 other breached websites</a> listed for sale on a dark web marketplace. The breach included almost 11 million records with 1.2 million unique email addresses. Names, usernames and plain text passwords were also exposed. The data was provided to HIBP by <a href=\"https://breachbase.pw/\" target=\"_blank\" rel=\"noopener\">breachbase.pw</a>.",
+    "LogoPath": "https://logos.haveibeenpwned.com/Catho.png",
+    "Attribution": null,
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "DisclosureUrl": null,
     "DataClasses": [
       "Email addresses",
@@ -5301,6 +5359,7 @@
   },
   {
     "Name": "Chess",
+<<<<<<< HEAD
     "Title": "Chess.com (2023)",
     "Domain": "chess.com",
     "BreachDate": "2023-11-08",
@@ -5335,6 +5394,15 @@
     "ModifiedDate": "2026-09-13T13:09:11Z",
     "PwnCount": 4653212,
     "Description": "In August 2026, <a href=\"https://securityaffairs.com/197174/breaking-news/chess-com-leak-exposes-7-3-million-users-evidence-points-to-scraping.html\" target=\"_blank\" rel=\"noopener\">millions of records allegedly sourced from Chess.com were posted online</a>. The data contained 7.3M rows with 4.6M unique email addresses, along with usernames, names, countries and data relating to users' Chess.com accounts. Analysis of the data suggested it had been obtained by scraping. When loaded into HIBP, 99% of the email addresses had already appeared in previous data breaches, further supporting the scraping theory. <a href=\"https://www.troyhunt.com/when-is-a-scrape-a-breach/\" target=\"_blank\" rel=\"noopener\">Read more about scrapes and data breaches.</a>",
+=======
+    "Title": "Chess",
+    "Domain": "chess.com",
+    "BreachDate": "2023-11-08",
+    "AddedDate": "2023-11-10T02:02:26Z",
+    "ModifiedDate": "2026-02-08T19:48:57Z",
+    "PwnCount": 1274077,
+    "Description": "In November 2023, <a href=\"https://www.hackread.com/hacker-leaks-scraped-chess-com-user-records/\" target=\"_blank\" rel=\"noopener\">over 800k user records were scraped from the Chess website and posted to a popular hacking forum</a>. The data included email address, name, username and the geographic location of the user. A further 446k scraped records were later provided and added to HIBP.",
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "LogoPath": "https://logos.haveibeenpwned.com/Chess.png",
     "Attribution": null,
     "DisclosureUrl": null,
@@ -6399,6 +6467,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "Crunchbase",
     "Title": "Crunchbase",
     "Domain": "crunchbase.com",
@@ -6429,6 +6498,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "Crunchyroll",
     "Title": "Crunchyroll",
     "Domain": "crunchyroll.com",
@@ -6664,6 +6735,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "CyrusOne",
     "Title": "CyrusOne",
     "Domain": "cyrusone.com",
@@ -6694,6 +6766,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "D3scene",
     "Title": "D3Scene",
     "Domain": "d3scene.com",
@@ -7177,6 +7251,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "Decathlon",
     "Title": "Decathlon",
     "Domain": "decathlon.fr",
@@ -7205,6 +7280,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "Deezer",
     "Title": "Deezer",
     "Domain": "deezer.com",
@@ -7787,6 +7864,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "DoorDash2026",
     "Title": "DoorDash (2026)",
     "Domain": "doordash.com",
@@ -7814,6 +7892,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "Dota2",
     "Title": "Dota2",
     "Domain": "dev.dota2.com",
@@ -7841,6 +7921,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "DoubleCounter",
     "Title": "Double Counter",
     "Domain": "doublecounter.gg",
@@ -7868,6 +7949,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "Doxbin",
     "Title": "Doxbin",
     "Domain": "doxbin.com",
@@ -8595,7 +8678,11 @@
     "ModifiedDate": "2022-01-05T04:11:30Z",
     "PwnCount": 4324770,
     "Description": "In January 2021, <a href=\"https://www.troyhunt.com/data-from-the-emotet-malware-is-now-searchable-in-have-i-been-pwned-courtesy-of-the-fbi-and-nhtcu\" target=\"_blank\" rel=\"noopener\">the FBI in partnership with the Dutch NHTCU, German BKA and other international law enforcement agencies brought down the world's most dangerous malware: Emotet</a>. The agencies obtained data collected by the malware and provided impacted email addresses to HIBP so that impacted individuals and domain owners could assess their exposure. <a href=\"https://www.troyhunt.com/data-from-the-emotet-malware-is-now-searchable-in-have-i-been-pwned-courtesy-of-the-fbi-and-nhtcu\" target=\"_blank\" rel=\"noopener\">Read more about the takedown and recommended actions</a>.",
+<<<<<<< HEAD
     "LogoPath": "https://logos.haveibeenpwned.com/Malware.png",
+=======
+    "LogoPath": "https://logos.haveibeenpwned.com/List.png",
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Attribution": null,
     "DisclosureUrl": null,
     "DataClasses": [
@@ -9144,6 +9231,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "ExactSciences",
     "Title": "Exact Sciences",
     "Domain": "exactsciences.com",
@@ -9174,6 +9262,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "Exactis",
     "Title": "Exactis",
     "Domain": "exactis.com",
@@ -9676,6 +9766,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "Fanlore",
     "Title": "Fanlore",
     "Domain": "fanlore.org",
@@ -9703,6 +9794,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "Fanpass",
     "Title": "Fanpass",
     "Domain": "fanpass.co.uk",
@@ -10211,6 +10304,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "Fluke",
     "Title": "Fluke",
     "Domain": "fluke.com",
@@ -10270,6 +10364,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "RobloxDeveloperConference2024",
     "Title": "FNTECH",
     "Domain": "fntech.com",
@@ -11378,6 +11474,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "GitesDeFrance",
     "Title": "G\u00eetes de France",
     "Domain": "gites-de-france.com",
@@ -11406,6 +11503,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "GiveSendGo",
     "Title": "GiveSendGo",
     "Domain": "givesendgo.com",
@@ -11460,6 +11559,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "GlendaleCommunityCollege",
     "Title": "Glendale Community College",
     "Domain": "glendale.edu",
@@ -11491,6 +11591,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "Glofox",
     "Title": "Glofox",
     "Domain": "glofox.com",
@@ -11608,6 +11710,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "GolfCanada",
     "Title": "Golf Canada",
     "Domain": "golfcanada.ca",
@@ -11665,6 +11768,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "gPotato",
     "Title": "gPotato",
     "Domain": "gpotato.com",
@@ -12049,6 +12154,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "Harvard",
     "Title": "Harvard",
     "Domain": "harvard.edu",
@@ -12090,6 +12196,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "Hathway",
     "Title": "Hathway",
     "Domain": "hathway.com",
@@ -12751,6 +12859,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "HoustonCityCollege",
     "Title": "Houston City College",
     "Domain": "hccs.edu",
@@ -12782,6 +12891,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "Houzz",
     "Title": "Houzz",
     "Domain": "houzz.com",
@@ -13508,6 +13619,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "InterConSecurity",
     "Title": "Inter-Con Security",
     "Domain": "icsecurity.com",
@@ -13537,6 +13649,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "IKO",
     "Title": "International Kiteboarding Organization",
     "Domain": "ikointl.com",
@@ -14474,11 +14588,19 @@
     "Domain": "kreditplus.com",
     "BreachDate": "2020-06-23",
     "AddedDate": "2020-08-03T03:52:51Z",
+<<<<<<< HEAD
     "ModifiedDate": "2026-10-29T04:15:13Z",
     "PwnCount": 768890,
     "Description": "In June 2020, the Indonesian credit service <a href=\"https://nakedsecurity.sophos.com/2020/07/02/133m-records-for-sale-as-fruits-of-data-breach-spree-keep-raining-down/\" target=\"_blank\" rel=\"noopener\">Kreditplus suffered a data breach</a> which exposed 896k records containing 769k unique email addresses. The breach exposed extensive personal information including names, family makeup, information on spouses, income and expenses, religions and employment information.",
     "LogoPath": "https://logos.haveibeenpwned.com/Kreditplus.png",
     "Attribution": "breachbase.pw",
+=======
+    "ModifiedDate": "2020-08-07T03:47:45Z",
+    "PwnCount": 768890,
+    "Description": "In June 2020, the Indonesian credit service <a href=\"https://nakedsecurity.sophos.com/2020/07/02/133m-records-for-sale-as-fruits-of-data-breach-spree-keep-raining-down/\" target=\"_blank\" rel=\"noopener\">Kreditplus suffered a data breach</a> which exposed 896k records containing 769k unique email addresses. The breach exposed extensive personal information including names, family makeup, information on spouses, income and expenses, religions and employment information. The data was provided to HIBP by <a href=\"https://breachbase.pw/\" target=\"_blank\" rel=\"noopener\">breachbase.pw</a>.",
+    "LogoPath": "https://logos.haveibeenpwned.com/Kreditplus.png",
+    "Attribution": null,
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "DisclosureUrl": null,
     "DataClasses": [
       "Dates of birth",
@@ -15129,6 +15251,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "LifeStance",
     "Title": "LifeStance",
     "Domain": "lifestance.com",
@@ -15161,6 +15284,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "LightsHope",
     "Title": "Light's Hope",
     "Domain": "lightshope.org",
@@ -15227,6 +15352,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "LimeLeads",
     "Title": "LimeLeads",
     "Domain": "limeleads.com",
@@ -15255,6 +15381,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "LimeVPN",
     "Title": "LimeVPN",
     "Domain": "limevpn.com",
@@ -15460,11 +15588,19 @@
     "Domain": "liveauctioneers.com",
     "BreachDate": "2020-06-19",
     "AddedDate": "2020-08-22T04:38:40Z",
+<<<<<<< HEAD
     "ModifiedDate": "2026-10-29T04:15:13Z",
     "PwnCount": 3385862,
     "Description": "In June 2020, the online antiques marketplace <a href=\"https://portswigger.net/daily-swig/liveauctioneers-data-breach-millions-of-cracked-passwords-for-sale-say-researchers\" target=\"_blank\" rel=\"noopener\">LiveAuctioneers suffered a data breach</a> which was subsequently sold online then extensively redistributed in the hacking community. The data contained 3.4 million records including names, email and IP addresses, physical addresses, phones numbers and passwords stored as unsalted MD5 hashes.",
     "LogoPath": "https://logos.haveibeenpwned.com/LiveAuctioneers.png",
     "Attribution": "breachbase.pw",
+=======
+    "ModifiedDate": "2020-08-22T04:54:52Z",
+    "PwnCount": 3385862,
+    "Description": "In June 2020, the online antiques marketplace <a href=\"https://portswigger.net/daily-swig/liveauctioneers-data-breach-millions-of-cracked-passwords-for-sale-say-researchers\" target=\"_blank\" rel=\"noopener\">LiveAuctioneers suffered a data breach</a> which was subsequently sold online then extensively redistributed in the hacking community. The data contained 3.4 million records including names, email and IP addresses, physical addresses, phones numbers and passwords stored as unsalted MD5 hashes. The data was provided to HIBP by <a href=\"https://breachbase.pw/\" target=\"_blank\" rel=\"noopener\">breachbase.pw</a>.",
+    "LogoPath": "https://logos.haveibeenpwned.com/LiveAuctioneers.png",
+    "Attribution": null,
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "DisclosureUrl": null,
     "DataClasses": [
       "Email addresses",
@@ -15956,6 +16092,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "MadisonSquareGardenSports",
     "Title": "Madison Square Garden Sports",
     "Domain": "msgsports.com",
@@ -15984,6 +16121,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "MagicDuel",
     "Title": "MagicDuel",
     "Domain": "magicduel.com",
@@ -16152,6 +16291,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "ManchesterAirportsGroup",
     "Title": "Manchester Airports Group",
     "Domain": "magairports.com",
@@ -16183,6 +16323,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "MangaTraders",
     "Title": "Manga Traders",
     "Domain": "mangatraders.com",
@@ -16679,6 +16821,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "McKesson",
     "Title": "McKesson",
     "Domain": "mckesson.com",
@@ -16710,6 +16853,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "MDPI",
     "Title": "MDPI",
     "Domain": "mdpi.com",
@@ -16764,6 +16909,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "Medela",
     "Title": "Medela",
     "Domain": "medela.com",
@@ -16795,6 +16941,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "MediaWorks",
     "Title": "MediaWorks",
     "Domain": "mediaworks.co.nz",
@@ -17397,6 +17545,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "MoodyBibleInstitute",
     "Title": "Moody Bible Institute",
     "Domain": "moody.edu",
@@ -17427,6 +17576,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "MoreleNet",
     "Title": "Morele.net",
     "Domain": "morele.net",
@@ -18094,7 +18245,11 @@
     "ModifiedDate": "2022-01-05T04:11:30Z",
     "PwnCount": 1121484,
     "Description": "In January 2021, <a href=\"http://troyhunt.com/nameless-malware-discovered-by-nordlocker-is-now-in-have-i-been-pwned\" target=\"_blank\" rel=\"noopener\">NordLocker provided HIBP 1.1 million email addresses collected by nameless malware</a>. The malware campaign ran between 2018 and 2020 and infected 3.25 million computers, stealing files, credentials and taking screenshots and photos using the computer's webcam. <a href=\"https://nordlocker.com/malware-analysis/\" target=\"_blank\" rel=\"noopener\">Read more in NordLocker's writeup about the Nameless malware that stole 1.2 TB of private data.</a>",
+<<<<<<< HEAD
     "LogoPath": "https://logos.haveibeenpwned.com/Malware.png",
+=======
+    "LogoPath": "https://logos.haveibeenpwned.com/List.png",
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Attribution": null,
     "DisclosureUrl": null,
     "DataClasses": [
@@ -18281,6 +18436,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "Neogen",
     "Title": "Neogen",
     "Domain": "neogen.com",
@@ -18311,6 +18467,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "Neopets",
     "Title": "Neopets",
     "Domain": "neopets.com",
@@ -18342,6 +18500,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "Nestle",
     "Title": "Nestl\u00e9",
     "Domain": "nestle.com",
@@ -18371,6 +18530,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "NetEase",
     "Title": "NetEase",
     "Domain": "163.com",
@@ -18647,6 +18808,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "NIUS",
     "Title": "NIUS",
     "Domain": "nius.de",
@@ -18676,6 +18838,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "Nival",
     "Title": "Nival",
     "Domain": "nival.com",
@@ -18908,7 +19072,11 @@
     "DisclosureUrl": "https://www.odido.nl/veiligheid",
     "DataClasses": [
       "Bank account numbers",
+<<<<<<< HEAD
       "Customer service records",
+=======
+      "Customer service comments",
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
       "Dates of birth",
       "Driver's licenses",
       "Email addresses",
@@ -19266,7 +19434,11 @@
     "ModifiedDate": "2025-05-23T20:39:21Z",
     "PwnCount": 16466858,
     "Description": "In May 2024, <a href=\"https://www.troyhunt.com/operation-endgame/\" target=\"_blank\" rel=\"noopener\">a coalition of international law enforcement agencies took down a series of botnets in a campaign they coined \"Operation Endgame\"</a>. Data seized in the operation included impacted email addresses and passwords which were provided to HIBP to help victims learn of their exposure.",
+<<<<<<< HEAD
     "LogoPath": "https://logos.haveibeenpwned.com/Malware.png",
+=======
+    "LogoPath": "https://logos.haveibeenpwned.com/List.png",
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Attribution": null,
     "DisclosureUrl": null,
     "DataClasses": [
@@ -19291,7 +19463,11 @@
     "ModifiedDate": "2025-05-25T21:41:13Z",
     "PwnCount": 15436844,
     "Description": "In May 2025, <a href=\"https://www.europol.europa.eu/media-press/newsroom/news/operation-endgame-strikes-again-ransomware-kill-chain-broken-its-source\" target=\"_blank\" rel=\"noopener\">a coalition of law enforcement agencies took down the criminal infrastructure behind the malware used to launch ransomware attacks</a> in a new phase of \"Operation Endgame\". This followed <a href=\"https://www.troyhunt.com/operation-endgame/\" target=\"_blank\" rel=\"noopener\">the first Operation Endgame exercise a year earlier</a>, with the latest action resulting in 15.3M victim email addresses being provided to HIBP by law enforcement. A further 43.8M victim passwords were also provided for <a href=\"https://haveibeenpwned.com/Passwords\">HIBP's Pwned Passwords service</a>.",
+<<<<<<< HEAD
     "LogoPath": "https://logos.haveibeenpwned.com/Malware.png",
+=======
+    "LogoPath": "https://logos.haveibeenpwned.com/List.png",
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Attribution": null,
     "DisclosureUrl": null,
     "DataClasses": [
@@ -19316,7 +19492,11 @@
     "ModifiedDate": "2025-11-13T10:40:04Z",
     "PwnCount": 2046030,
     "Description": "Between 10 and 13 November 2025, <a href=\"https://www.europol.europa.eu/media-press/newsroom/news/end-of-game-for-cybercrime-infrastructure-1025-servers-taken-down\" target=\"_blank\" rel=\"noopener\">the latest phase of Operation Endgame was coordinated from Europol's headquarters in The Hague</a>. The actions targeted one of the biggest infostealer Rhadamanthys, the Remote Access Trojan VenomRAT, and the botnet Elysium, all of which played a key role in international cybercrime. Authorities took down these three large cybercrime enablers and provided 2 million impacted email addresses and 7.4 million passwords to HIBP.",
+<<<<<<< HEAD
     "LogoPath": "https://logos.haveibeenpwned.com/Malware.png",
+=======
+    "LogoPath": "https://logos.haveibeenpwned.com/List.png",
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Attribution": null,
     "DisclosureUrl": null,
     "DataClasses": [
@@ -19338,10 +19518,17 @@
     "Domain": "",
     "BreachDate": "2026-06-18",
     "AddedDate": "2026-06-18T20:08:06Z",
+<<<<<<< HEAD
     "ModifiedDate": "2026-07-26T06:42:31Z",
     "PwnCount": 4348526,
     "Description": "On 18 June 2026, the latest phase of <a href=\"https://www.politie.nl/en/news/2026/june/18/international-law-enforcement-initiate-hunt-on-malware-group-socgholish.html\" target=\"_blank\" rel=\"noopener\">Operation Endgame targeted the SocGholish malware operation</a>, a prolific malware distribution network used to compromise systems and facilitate further cybercrime. Coordinated by international law enforcement agencies with support from Europol and Eurojust, the operation remediated almost 15,000 compromised websites and disrupted more than 100 servers and domains used to distribute malware. Authorities initially provided HIBP with 154k impacted email addresses and more than half a million previously unseen passwords. The following week, a further 4M email addresses and 9M passwords relating to <a href=\"https://www.europol.europa.eu/media-press/newsroom/news/global-cyber-strike-disrupts-socgholish-amadey-and-stealc-malware-networks\" target=\"_blank\" rel=\"noopener\">the StealC malware operation also targeted by Operation Endgame</a> were provided, followed by another 131k email addresses the following month, bringing the total to more than 4.3M unique email addresses.",
     "LogoPath": "https://logos.haveibeenpwned.com/Malware.png",
+=======
+    "ModifiedDate": "2026-06-18T20:08:06Z",
+    "PwnCount": 153527,
+    "Description": "On 18 June 2026, the latest phase of <a href=\"https://www.politie.nl/en/news/2026/june/18/international-law-enforcement-initiate-hunt-on-malware-group-socgholish.html\" target=\"_blank\" rel=\"noopener\">Operation Endgame targeted the SocGholish malware operation</a>, a prolific malware distribution network used to compromise systems and facilitate further cybercrime. Coordinated by international law enforcement agencies with support from Europol and Eurojust, the operation remediated almost 15,000 compromised websites and disrupted more than 100 servers and domains used to distribute malware. Authorities also provided HIBP with 154k impacted email addresses and more than half a million previously unseen passwords.",
+    "LogoPath": "https://logos.haveibeenpwned.com/List.png",
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Attribution": null,
     "DisclosureUrl": null,
     "DataClasses": [
@@ -19556,6 +19743,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "OzHairAndBeauty",
     "Title": "Oz Hair and Beauty",
     "Domain": "ozhairandbeauty.com",
@@ -19584,6 +19772,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "PaddyPower",
     "Title": "Paddy Power",
     "Domain": "paddypower.com",
@@ -19617,6 +19807,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "Paidwork",
     "Title": "Paidwork",
     "Domain": "paidwork.com",
@@ -19654,6 +19845,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "Pampling",
     "Title": "Pampling",
     "Domain": "pampling.com",
@@ -20830,11 +21023,19 @@
     "Domain": "proctoru.com",
     "BreachDate": "2020-06-26",
     "AddedDate": "2020-08-06T09:37:17Z",
+<<<<<<< HEAD
     "ModifiedDate": "2026-10-29T04:15:13Z",
     "PwnCount": 444453,
     "Description": "In June 2020, the online exam service <a href=\"https://www.smh.com.au/national/hackers-hit-university-online-exam-tool-20200806-p55j6h.html\" target=\"_blank\" rel=\"noopener\">ProctorU suffered a data breach</a> which was subsequently shared extensively across online hacking communities. The breach contained 444k user records including names, email and physical addresses, phones numbers and passwords stored as bcrypt hashes.",
     "LogoPath": "https://logos.haveibeenpwned.com/ProctorU.png",
     "Attribution": "breachbase.pw",
+=======
+    "ModifiedDate": "2020-08-06T09:37:17Z",
+    "PwnCount": 444453,
+    "Description": "In June 2020, the online exam service <a href=\"https://www.smh.com.au/national/hackers-hit-university-online-exam-tool-20200806-p55j6h.html\" target=\"_blank\" rel=\"noopener\">ProctorU suffered a data breach</a> which was subsequently shared extensively across online hacking communities. The breach contained 444k user records including names, email and physical addresses, phones numbers and passwords stored as bcrypt hashes. The data was provided to HIBP by <a href=\"https://breachbase.pw/\" target=\"_blank\" rel=\"noopener\">breachbase.pw</a>.",
+    "LogoPath": "https://logos.haveibeenpwned.com/ProctorU.png",
+    "Attribution": null,
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "DisclosureUrl": null,
     "DataClasses": [
       "Email addresses",
@@ -21175,7 +21376,11 @@
     "ModifiedDate": "2023-08-29T19:40:03Z",
     "PwnCount": 6431319,
     "Description": "In August 2023, <a href=\"https://www.troyhunt.com/data-from-the-qakbot-malware-is-now-searchable-in-have-i-been-pwned-courtesy-of-the-fbi\" target=\"_blank\" rel=\"noopener\">the US Justice Department announced a multinational operation involving actions in the United States, France, Germany, the Netherlands, and the United Kingdom to disrupt the botnet and malware known as Qakbot and take down its infrastructure</a>. After the takedown, 6.43M email addresses were provided to HIBP to help notify victims of the malware.",
+<<<<<<< HEAD
     "LogoPath": "https://logos.haveibeenpwned.com/Malware.png",
+=======
+    "LogoPath": "https://logos.haveibeenpwned.com/List.png",
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Attribution": null,
     "DisclosureUrl": null,
     "DataClasses": [
@@ -21315,6 +21520,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "Questel",
     "Title": "Questel",
     "Domain": "questel.com",
@@ -21345,6 +21551,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "QuestionPro",
     "Title": "QuestionPro",
     "Domain": "questionpro.com",
@@ -21873,7 +22081,11 @@
     "ModifiedDate": "2022-01-05T04:11:30Z",
     "PwnCount": 441657,
     "Description": "In December 2021, <a href=\"https://twitter.com/MayhemDayOne/status/1474749233475596292\" target=\"_blank\" rel=\"noopener\">logs from the RedLine Stealer malware were left publicly exposed and were then obtained by security researcher Bob Diachenko</a>. The data included 441 thousand unique email addresses, usernames and plain text passwords.",
+<<<<<<< HEAD
     "LogoPath": "https://logos.haveibeenpwned.com/Malware.png",
+=======
+    "LogoPath": "https://logos.haveibeenpwned.com/List.png",
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Attribution": null,
     "DisclosureUrl": null,
     "DataClasses": [
@@ -22087,6 +22299,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "RingCentral",
     "Title": "RingCentral",
     "Domain": "ringcentral.com",
@@ -22114,6 +22327,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "RiverCityMedia",
     "Title": "River City Media Spam List",
     "Domain": "rivercitymediaonline.com",
@@ -22544,11 +22759,19 @@
     "Domain": "scentbird.com",
     "BreachDate": "2020-06-22",
     "AddedDate": "2020-07-30T00:11:15Z",
+<<<<<<< HEAD
     "ModifiedDate": "2026-10-29T04:15:13Z",
     "PwnCount": 5814988,
     "Description": "In June 2020, the online fragrance service <a href=\"https://www.bleepingcomputer.com/news/security/hacker-leaks-386-million-user-records-from-18-companies-for-free/\" target=\"_blank\" rel=\"noopener\">Scentbird suffered a data breach</a> that exposed the personal information of over 5.8 million customers. Personal information including names, email addresses, genders, dates of birth, passwords stored as bcrypt hashes and indicators of password strength were all exposed.",
     "LogoPath": "https://logos.haveibeenpwned.com/Scentbird.png",
     "Attribution": "breachbase.pw",
+=======
+    "ModifiedDate": "2020-07-30T00:11:15Z",
+    "PwnCount": 5814988,
+    "Description": "In June 2020, the online fragrance service <a href=\"https://www.bleepingcomputer.com/news/security/hacker-leaks-386-million-user-records-from-18-companies-for-free/\" target=\"_blank\" rel=\"noopener\">Scentbird suffered a data breach</a> that exposed the personal information of over 5.8 million customers. Personal information including names, email addresses, genders, dates of birth, passwords stored as bcrypt hashes and indicators of password strength were all exposed. The data was provided to HIBP by <a href=\"https://breachbase.pw/\" target=\"_blank\" rel=\"noopener\">breachbase.pw</a>.",
+    "LogoPath": "https://logos.haveibeenpwned.com/Scentbird.png",
+    "Attribution": null,
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "DisclosureUrl": null,
     "DataClasses": [
       "Dates of birth",
@@ -22872,6 +23095,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "Sharecare",
     "Title": "Sharecare",
     "Domain": "sharecare.com",
@@ -22905,6 +23129,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "ShareThis",
     "Title": "ShareThis",
     "Domain": "sharethis.com",
@@ -23494,11 +23720,19 @@
     "Domain": "sonicbids.com",
     "BreachDate": "2019-12-30",
     "AddedDate": "2020-08-18T07:39:37Z",
+<<<<<<< HEAD
     "ModifiedDate": "2026-10-29T04:15:13Z",
     "PwnCount": 751700,
     "Description": "In December 2019, the booking website <a href=\"https://oag.ca.gov/system/files/Sonicbids%20-%20%20CA.pdf\" target=\"_blank\" rel=\"noopener\">Sonicbids suffered a data breach</a> which they attributed to \"a data privacy event involving our third-party cloud hosting services\". The breach contained 752k user records including names and usernames, email addresses and passwords stored as PBKDF2 hashes.",
     "LogoPath": "https://logos.haveibeenpwned.com/Sonicbids.png",
     "Attribution": "breachbase.pw",
+=======
+    "ModifiedDate": "2020-08-18T07:39:37Z",
+    "PwnCount": 751700,
+    "Description": "In December 2019, the booking website <a href=\"https://oag.ca.gov/system/files/Sonicbids%20-%20%20CA.pdf\" target=\"_blank\" rel=\"noopener\">Sonicbids suffered a data breach</a> which they attributed to \"a data privacy event involving our third-party cloud hosting services\". The breach contained 752k user records including names and usernames, email addresses and passwords stored as PBKDF2 hashes. The data was provided to HIBP by <a href=\"https://breachbase.pw/\" target=\"_blank\" rel=\"noopener\">breachbase.pw</a>.",
+    "LogoPath": "https://logos.haveibeenpwned.com/Sonicbids.png",
+    "Attribution": null,
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "DisclosureUrl": null,
     "DataClasses": [
       "Email addresses",
@@ -23745,6 +23979,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "SplitVPN",
     "Title": "SplitVPN",
     "Domain": "splitvpn.io",
@@ -23773,6 +24008,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "Sport2000",
     "Title": "Sport 2000",
     "Domain": "sport2000.fr",
@@ -24587,6 +24824,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "Suno",
     "Title": "Suno",
     "Domain": "suno.com",
@@ -24616,6 +24854,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "SuperDraft",
     "Title": "SuperDraft",
     "Domain": "superdraft.io",
@@ -24816,11 +25056,19 @@
     "Domain": "swvl.com",
     "BreachDate": "2020-06-23",
     "AddedDate": "2020-07-31T06:24:42Z",
+<<<<<<< HEAD
     "ModifiedDate": "2026-10-29T04:15:13Z",
     "PwnCount": 4195918,
     "Description": "In June 2020, the Egyptian bus operator <a href=\"https://portswigger.net/daily-swig/egyptian-bus-operator-swvl-hit-by-data-breach\" target=\"_blank\" rel=\"noopener\">Swvl suffered a data breach</a> which impacted over 4 million members of the service. The exposed data included names, email addresses, phone numbers, profile photos, partial credit card data (type and last 4 digits) and passwords stored as bcrypt hashes, all of which was subsequently shared extensively throughout online hacking communities.",
     "LogoPath": "https://logos.haveibeenpwned.com/Swvl.png",
     "Attribution": "breachbase.pw",
+=======
+    "ModifiedDate": "2020-07-31T07:59:49Z",
+    "PwnCount": 4195918,
+    "Description": "In June 2020, the Egyptian bus operator <a href=\"https://portswigger.net/daily-swig/egyptian-bus-operator-swvl-hit-by-data-breach\" target=\"_blank\" rel=\"noopener\">Swvl suffered a data breach</a> which impacted over 4 million members of the service. The exposed data included names, email addresses, phone numbers, profile photos, partial credit card data (type and last 4 digits) and passwords stored as bcrypt hashes, all of which was subsequently shared extensively throughout online hacking communities. The data was provided to HIBP by <a href=\"https://breachbase.pw/\" target=\"_blank\" rel=\"noopener\">breachbase.pw</a>.",
+    "LogoPath": "https://logos.haveibeenpwned.com/Swvl.png",
+    "Attribution": null,
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "DisclosureUrl": null,
     "DataClasses": [
       "Email addresses",
@@ -24890,6 +25138,7 @@
     "IsStealerLog": true
   },
   {
+<<<<<<< HEAD
     "Name": "Sysco",
     "Title": "Sysco",
     "Domain": "sysco.com",
@@ -24921,6 +25170,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "T2",
     "Title": "T2",
     "Domain": "t2tea.com",
@@ -26120,6 +26371,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "TooLost",
     "Title": "Too Lost",
     "Domain": "toolost.com",
@@ -26157,6 +26409,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "ToonDoo",
     "Title": "ToonDoo",
     "Domain": "toondoo.com",
@@ -26444,7 +26698,11 @@
     "ModifiedDate": "2022-01-05T04:11:30Z",
     "PwnCount": 43432346,
     "Description": "In June 2018, the command and control server of a malicious botnet known as the \"Trik Spam Botnet\" <a href=\"https://www.bleepingcomputer.com/news/security/trik-spam-botnet-leaks-43-million-email-addresses/\" target=\"_blank\" rel=\"noopener\">was misconfigured such that it exposed the email addresses of more than 43 million people</a>. The researchers who discovered the exposed Russian server believe the list of addresses was used to distribute various malware strains via malspam campaigns (emails designed to deliver malware).",
+<<<<<<< HEAD
     "LogoPath": "https://logos.haveibeenpwned.com/Malware.png",
+=======
+    "LogoPath": "https://logos.haveibeenpwned.com/Email.png",
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Attribution": null,
     "DisclosureUrl": null,
     "DataClasses": [
@@ -27247,11 +27505,19 @@
     "Domain": "utahgunexchange.com",
     "BreachDate": "2020-07-17",
     "AddedDate": "2020-08-19T07:56:09Z",
+<<<<<<< HEAD
     "ModifiedDate": "2026-10-29T04:15:13Z",
     "PwnCount": 235233,
     "Description": "In July 2020, <a href=\"https://www.forbes.com/sites/daveywinder/2020/08/15/gun-owners-beware-hacker-offers-240000-stolen-records-on-dark-web-report-utah-gun-exchange-amazon-cloud/\" target=\"_blank\" rel=\"noopener\">the Utah Gun Exchange website suffered a data breach</a> which included several other associated websites. In total, 235k unique email addresses were exposed before being traded online alongside names, usernames, genders, IP addresses and password hashes.",
     "LogoPath": "https://logos.haveibeenpwned.com/UtahGunExchange.png",
     "Attribution": "breachbase.pw",
+=======
+    "ModifiedDate": "2020-08-19T08:05:00Z",
+    "PwnCount": 235233,
+    "Description": "In July 2020, <a href=\"https://www.forbes.com/sites/daveywinder/2020/08/15/gun-owners-beware-hacker-offers-240000-stolen-records-on-dark-web-report-utah-gun-exchange-amazon-cloud/\" target=\"_blank\" rel=\"noopener\">the Utah Gun Exchange website suffered a data breach</a> which included several other associated websites. In total, 235k unique email addresses were exposed before being traded online alongside names, usernames, genders, IP addresses and password hashes. The data was provided to HIBP by <a href=\"https://breachbase.pw/\" target=\"_blank\" rel=\"noopener\">breachbase.pw</a>.",
+    "LogoPath": "https://logos.haveibeenpwned.com/UtahGunExchange.png",
+    "Attribution": null,
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "DisclosureUrl": null,
     "DataClasses": [
       "Email addresses",
@@ -29317,6 +29583,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "YouHack",
     "Title": "YouHack",
     "Domain": "youhack.ru",
@@ -29344,6 +29611,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "Youku",
     "Title": "Youku",
     "Domain": "youku.com",
@@ -29846,11 +30115,19 @@
     "Domain": "zoosk.com",
     "BreachDate": "2020-01-12",
     "AddedDate": "2020-08-07T03:46:38Z",
+<<<<<<< HEAD
     "ModifiedDate": "2026-10-29T04:15:36Z",
     "PwnCount": 23927853,
     "Description": "In January 2020, the online dating service <a href=\"https://grahamcluley.com/zoosk-hacking/\" target=\"_blank\" rel=\"noopener\">Zoosk suffered a data breach</a> which was subsequently shared extensively across online hacking communities. The breach contained 24 million unique email addresses alongside extensive personal information including genders, sexualities, dates of birth, physical attributes such as height and weight, religions, ethnicities and political views. The breach also allegedly exposed MD5 password hashes, although the data circulating in hacking circles had this field nulled out.",
     "LogoPath": "https://logos.haveibeenpwned.com/Zoosk.png",
     "Attribution": "breachbase.pw",
+=======
+    "ModifiedDate": "2020-08-07T03:46:38Z",
+    "PwnCount": 23927853,
+    "Description": "In January 2020, the online dating service <a href=\"https://grahamcluley.com/zoosk-hacking/\" target=\"_blank\" rel=\"noopener\">Zoosk suffered a data breach</a> which was subsequently shared extensively across online hacking communities. The breach contained 24 million unique email addresses alongside extensive personal information including genders, sexualities, dates of birth, physical attributes such as height and weight, religions, ethnicities and political views. The breach also allegedly exposed MD5 password hashes, although the data circulating in hacking circles had this field nulled out. The breach was provided to HIBP by <a href=\"https://breachbase.pw/\" target=\"_blank\" rel=\"noopener\">breachbase.pw</a>.",
+    "LogoPath": "https://logos.haveibeenpwned.com/Zoosk.png",
+    "Attribution": null,
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "DisclosureUrl": null,
     "DataClasses": [
       "Dates of birth",
@@ -30021,6 +30298,7 @@
     "IsStealerLog": false
   },
   {
+<<<<<<< HEAD
     "Name": "SberSpasibo",
     "Title": "\u0421\u0431\u0435\u0440\u0421\u043f\u0430\u0441\u0438\u0431\u043e (SberSpasibo)",
     "Domain": "spasibosberbank.ru",
@@ -30049,6 +30327,8 @@
     "IsStealerLog": false
   },
   {
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "Name": "SprashivaiRu",
     "Title": "\u0421\u043f\u0440\u0430\u0448\u0438\u0432\u0430\u0439.\u0440\u0443",
     "Domain": "sprashivai.ru",
@@ -30084,11 +30364,19 @@
     "Domain": "ggumim.co.kr",
     "BreachDate": "2020-03-27",
     "AddedDate": "2020-08-02T05:34:42Z",
+<<<<<<< HEAD
     "ModifiedDate": "2026-10-29T04:15:13Z",
     "PwnCount": 1298651,
     "Description": "In March 2020, the Korean interior decoration website <a href=\"https://www.bleepingcomputer.com/news/security/hacker-leaks-386-million-user-records-from-18-companies-for-free/\" target=\"_blank\" rel=\"noopener\">???? (Decorating the House) suffered a data breach</a> which impacted almost 1.3 million members. Served via the URL <a href=\"https://www.ggumim.co.kr/\" target=\"_blank\" rel=\"noopener\">ggumim.co.kr</a>, the exposed data included email addresses, names, usernames and phone numbers, all of which was subsequently shared extensively throughout online hacking communities.",
     "LogoPath": "https://logos.haveibeenpwned.com/DecoratingTheHouse.png",
     "Attribution": "breachbase.pw",
+=======
+    "ModifiedDate": "2020-08-02T05:34:42Z",
+    "PwnCount": 1298651,
+    "Description": "In March 2020, the Korean interior decoration website <a href=\"https://www.bleepingcomputer.com/news/security/hacker-leaks-386-million-user-records-from-18-companies-for-free/\" target=\"_blank\" rel=\"noopener\">???? (Decorating the House) suffered a data breach</a> which impacted almost 1.3 million members. Served via the URL <a href=\"https://www.ggumim.co.kr/\" target=\"_blank\" rel=\"noopener\">ggumim.co.kr</a>, the exposed data included email addresses, names, usernames and phone numbers, all of which was subsequently shared extensively throughout online hacking communities. The data was provided to HIBP by <a href=\"https://breachbase.pw/\" target=\"_blank\" rel=\"noopener\">breachbase.pw</a>.",
+    "LogoPath": "https://logos.haveibeenpwned.com/DecoratingTheHouse.png",
+    "Attribution": null,
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     "DisclosureUrl": null,
     "DataClasses": [
       "Email addresses",

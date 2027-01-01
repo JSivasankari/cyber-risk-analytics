@@ -12,6 +12,7 @@ def render(filt):
     col1, col2 = st.columns([2, 1])
     with col1:
         section_title("Breach → Disclosure Lag (bubble = scale)")
+<<<<<<< HEAD
         st.plotly_chart(lag_fig(filt), width="stretch")
     with col2:
         section_title("Credential vs Non-Credential")
@@ -19,6 +20,15 @@ def render(filt):
 
     section_title("Top 15 Most Leaked Data Types")
     st.plotly_chart(data_class_fig(filt), width="stretch")
+=======
+        st.plotly_chart(lag_fig(filt), use_container_width=True)
+    with col2:
+        section_title("Credential vs Non-Credential")
+        st.plotly_chart(credential_fig(filt), use_container_width=True)
+
+    section_title("Top 15 Most Leaked Data Types")
+    st.plotly_chart(data_class_fig(filt), use_container_width=True)
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
 
     med_lag = filt["DisclosureLagDays"].median()
     over_year = (filt["DisclosureLagDays"] > 365).mean() * 100

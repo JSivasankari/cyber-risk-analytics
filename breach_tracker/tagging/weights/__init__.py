@@ -16,6 +16,7 @@ DATA_CLASS_WEIGHTS = {
     **CREDENTIALS, **FINANCIAL, **IDENTITY, **HEALTH,
     **PERSONAL, **CONTACT, **TECHNICAL, **PROFILE,
 }
+<<<<<<< HEAD
 
 
 def split_classes(data_classes_str) -> set:
@@ -23,3 +24,5 @@ def split_classes(data_classes_str) -> set:
     if not isinstance(data_classes_str, str):
         return set()
     return {c.strip().lower() for c in data_classes_str.split(",") if c.strip()}
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff

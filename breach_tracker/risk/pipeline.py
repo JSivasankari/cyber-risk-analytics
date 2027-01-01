@@ -18,7 +18,10 @@ def main():
     print(f"      ✓ {len(risk_df)} industries scored")
     cols = ["Industry", "RiskScore", "RiskLabel", "BreachCount"]
     print(risk_df[cols].head(8).to_string(index=False))
+<<<<<<< HEAD
     risk_df.to_csv(data_path("industry_risk.csv"), index=False)
+=======
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
     print("[3/5] Computing yearly trend data...")
     trend_df = compute_yearly_trend(df)
     print("[4/5] Computing data class frequency matrix...")

@@ -21,7 +21,11 @@ def render(filt):
 
     st.dataframe(
         view_df[COLUMNS].sort_values("PwnMillions", ascending=False),
+<<<<<<< HEAD
         width="stretch", height=500, hide_index=True)
+=======
+        use_container_width=True, height=500, hide_index=True)
+>>>>>>> df68a00172aae6de9cc68fef04741d09287882ff
 
     csv = view_df.to_csv(index=False).encode("utf-8")
     st.download_button(
